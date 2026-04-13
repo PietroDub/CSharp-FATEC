@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="Delegate/Delegate.csproj" Id="875ed159-60b5-48b3-85fb-b70691963743" />
+  <Project Path="EventHandler-com-argumentos/EventHandler-com-argumentos.csproj" Id="b185d5bc-4774-45bd-ba82-9fb5586fb922" />
+  <Project Path="EventHandler-sem-argumentos/EventHandler-sem-argumentos.csproj" Id="e869f690-3429-4a75-81c4-cf7e137851a6" />
+  <Project Path="Evento/Evento.csproj" Id="775d46b0-8c90-42f1-aeab-82a7f98e45f1" />
+  <Project Path="ExcecaoPersonalizada/ExcecaoPersonalizada.csproj" />
+  <Project Path="Exercicio1/Exercicio1.csproj" Id="4f7eda9d-d1d5-434a-b913-1adfcb4e0c79" />
+  <Project Path="Exercicio3/Exercicio3.csproj" Id="de2e0b7a-8543-4bf0-ae93-2345df1a1173" />
+  <Project Path="Exercicio4/Exercicio4.csproj" Id="c1b4c143-d2f4-4b2c-8adb-083467bc0f9d" />
+  <Project Path="Exercicio4Linq/Exercicio4Linq.csproj" Id="ccce826b-a784-442e-ba65-c608c5ec9be5" />
+  <Project Path="Exercicios2/Exercicios2.csproj" Id="b387306f-483b-4ec8-9f65-cf18960d73d5" />
+  <Project Path="ExerciciosLinq/ExerciciosLinq.csproj" Id="43ef2b9d-d340-469b-84d2-98f3a6e04bae" />
+  <Project Path="Exercico2/Exercico2.csproj" Id="0c7fb9ae-f833-4806-9645-0eae4bd8c351" />
+  <Project Path="Linq/Linq.csproj" Id="0f23e1ac-73c2-490d-88d4-2b8a1797acf0" />
+  <Project Path="Throw/Throw.csproj" />
+  <Project Path="Try_catch/Try_catch.csproj" />
+</Solution>
